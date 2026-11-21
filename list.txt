@@ -1,7 +1,12 @@
 aepfel
 birnen
+orangen
 bier
 leberkaaas
 chips
 wurst
 kaese
+tomaten
+gurkerl
+paprika
+salat
