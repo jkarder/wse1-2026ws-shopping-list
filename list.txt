@@ -2,6 +2,7 @@ aepfel
 birnen
 bier
 leberkaaas
+bananen
 chips
 wurst
 kaese
