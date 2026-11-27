@@ -18,3 +18,4 @@ maroni
 rumkugel
 brezeln
 bosna
+schoki
