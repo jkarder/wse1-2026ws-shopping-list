@@ -1,4 +1,5 @@
 punsch
+lebkuchen
 aepfel
 birnen
 orangen
